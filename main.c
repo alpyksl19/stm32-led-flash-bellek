@@ -1,4 +1,4 @@
-/*Mustafa Alperen Yüksel  - 23010310082*/
+/*Mustafa Alperen Yüksel*/
 /* USER CODE BEGIN Header */
 /**
   ******************************************************************************
